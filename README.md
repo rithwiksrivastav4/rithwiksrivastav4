@@ -276,7 +276,7 @@ I specialize in **Terraform, Kubernetes, Docker, Ansible, ArgoCD, and GitHub Act
 ## 😂 Random Dev Meme
 
 <p align="center">
-  <img src="memes/meme5.png?cachebust=1797557887" width="400px" alt="Random Dev Meme" />
+  <img src="memes/meme2.png?cachebust=1797577788" width="400px" alt="Random Dev Meme" />
 </p>
 
 ---
